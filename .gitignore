@@ -1,0 +1,48 @@
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ==================== Jupyter ====================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ==================== IDEs ====================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ==================== ML / Data ====================
+# Raw dataset (too large for git — download from Kaggle)
+data/
+lung-segmentation-data/
+*.zip
+*.tar.gz
+
+# Intermediate files
+*.log
+tensorboard_logs/
+runs/
+wandb/
+
+# Model checkpoints (keep only best_model.h5)
+checkpoints/
+*.ckpt
+*.pb
+!model/best_model.h5
+
+# ==================== OS ====================
+*.DS_Store
+._*
+desktop.ini

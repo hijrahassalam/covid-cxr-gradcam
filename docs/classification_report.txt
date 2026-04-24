@@ -1,0 +1,46 @@
+============================================================
+Test Set Classification Report
+Dataset: COVID-QU-Ex (official test split)
+Test images: 6,788
+============================================================
+
+              precision    recall  f1-score   support
+
+    COVID-19       0.99      0.98      0.99      2395
+   Non-COVID       0.92      0.95      0.94      2253
+      Normal       0.94      0.92      0.93      2140
+
+    accuracy                           0.95      6788
+   macro avg       0.95      0.95      0.95      6788
+weighted avg       0.95      0.95      0.95      6788
+
+Overall Accuracy: 95.27%
+
+============================================================
+Confusion Matrix (rows = true, columns = predicted)
+============================================================
+
+                COVID-19   Non-COVID    Normal
+COVID-19          2352         22         21
+Non-COVID            9       2142        102
+Normal               8        159       1973
+
+============================================================
+Per-class breakdown
+============================================================
+
+COVID-19:
+  Correctly classified: 2352 / 2395 (98.2%)
+  False negatives: 43 (1.8%)
+  Misclassified as Non-COVID: 22
+  Misclassified as Normal: 21
+
+Non-COVID:
+  Correctly classified: 2142 / 2253 (95.1%)
+  Misclassified as COVID-19: 9
+  Misclassified as Normal: 102
+
+Normal:
+  Correctly classified: 1973 / 2140 (92.2%)
+  Misclassified as COVID-19: 8
+  Misclassified as Non-COVID: 159
